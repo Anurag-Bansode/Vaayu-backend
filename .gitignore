@@ -1,0 +1,11 @@
+.env
+/vaayu/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+frontend/node_modules/
+.DS_Store
+.vscode/
+.idea/
+*.log
